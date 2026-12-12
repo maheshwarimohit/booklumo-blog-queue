@@ -22,6 +22,7 @@ One JSON file per article in `posts/`, named `YYYY-MM-DD-slug.json`:
   "meta_description": "SEO description (140–160 characters).",
   "publish_at": "2026-12-14 12:30:00",
   "topic": "short topic label, used to avoid repeats",
+  "target_keyword": "the keyword from TOPICS.md",
   "content": "<p>Article body as HTML…</p>"
 }
 ```
@@ -36,6 +37,10 @@ remembers imported file names, and deleting a post in the dashboard is permanent
 <thead> <tbody> <tr> <th> <td> <br> <hr> <code>`. Everything else (attributes,
 images, scripts, styles) is stripped on import. Do not repeat the title as an `<h1>`.
 Each `<h2>` becomes an entry in the article's "On this page" list.
+
+## Topics and keywords
+
+Pick topics from `TOPICS.md` in order and follow its rules (dates, target keyword, status).
 
 ## Audience and voice
 
