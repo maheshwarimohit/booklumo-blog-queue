@@ -6,8 +6,8 @@ file it lists. Each article stays hidden on the site until its `publish_at` time
 
 ## Schedule
 
-- 5 articles per week: **Monday to Friday, 12:30:00 IST** (`Asia/Kolkata`).
-- A scheduled Claude task writes next week's five every **Sunday**.
+- 7 articles per week: **every day, 12:30:00 IST** (`Asia/Kolkata`).
+- A scheduled Claude task writes the coming week's articles every **Sunday** (that Sunday through the following Sunday, filling any missing dates).
 
 ## File format
 
