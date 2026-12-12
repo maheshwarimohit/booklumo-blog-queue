@@ -40,7 +40,7 @@ Each `<h2>` becomes an entry in the article's "On this page" list.
 
 ## Topics and keywords
 
-Pick topics from `TOPICS.md` in order and follow its rules (dates, target keyword, status).
+Pick topics from `TOPICS.md` in order and follow its rules (dates, target keyword, status). Also follow its **Core keywords** section: one natural in-context link to https://booklumo.com/ per article with a varied core-keyword anchor.
 
 ## Audience and voice
 
