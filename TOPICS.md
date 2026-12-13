@@ -39,12 +39,12 @@ When adding new rows, keep roughly one CORE row per week.
 
 | # | Working title | Target keyword | Audience | Intent | Not before | Not after | Status |
 |---|---|---|---|---|---|---|---|
-| 1 | A 30-minute weekly admin routine for appointment businesses | weekly admin routine small business | All | How-to / routine |  |  |  |
-| 2 | How to add a booking button to your Google Business Profile | google business profile booking link | All (local) | How-to |  |  |  |
-| 3 | Holiday season bookings: how to handle the December rush | holiday season salon bookings | Salons, spas, barbers | Seasonal how-to |  | 2026-12-20 |  |
-| 4 | How to set up online appointment booking for free (step by step) | appointment booking for free | All | How-to (CORE) |  |  |  |
-| 5 | How to reduce no-shows for dog grooming appointments | dog grooming no shows | Dog groomers | Niche problem |  |  |  |
-| 6 | How to price your services: a simple formula for service businesses | how to price services small business | All | Framework |  |  |  |
+| 1 | A 30-minute weekly admin routine for appointment businesses | weekly admin routine small business | All | How-to / routine |  |  | 2026-12-13-weekly-admin-routine-small-business.json |
+| 2 | How to add a booking button to your Google Business Profile | google business profile booking link | All (local) | How-to |  |  | 2026-12-16-google-business-profile-booking-link.json |
+| 3 | Holiday season bookings: how to handle the December rush | holiday season salon bookings | Salons, spas, barbers | Seasonal how-to |  | 2026-12-20 | 2026-12-17-holiday-season-salon-bookings.json |
+| 4 | How to set up online appointment booking for free (step by step) | appointment booking for free | All | How-to (CORE) |  |  | 2026-12-18-set-up-appointment-booking-for-free.json |
+| 5 | How to reduce no-shows for dog grooming appointments | dog grooming no shows | Dog groomers | Niche problem |  |  | 2026-12-19-reduce-dog-grooming-no-shows.json |
+| 6 | How to price your services: a simple formula for service businesses | how to price services small business | All | Framework |  |  | 2026-12-20-how-to-price-services-small-business.json |
 | 7 | Client intake forms: what to ask before a first appointment (templates) | client intake form template | Salons, spas, therapists, trainers | Templates |  |  |  |
 | 8 | How to ask clients for Google reviews (scripts and templates) | how to ask for google reviews | All | Templates |  |  |  |
 | 9 | Christmas and New Year opening hours: how to plan and announce them | holiday opening hours announcement | All | Seasonal templates | 2026-12-20 | 2026-12-27 |  |
