@@ -45,13 +45,13 @@ When adding new rows, keep roughly one CORE row per week.
 | 4 | How to set up online appointment booking for free (step by step) | appointment booking for free | All | How-to (CORE) |  |  | 2026-12-18-set-up-appointment-booking-for-free.json |
 | 5 | How to reduce no-shows for dog grooming appointments | dog grooming no shows | Dog groomers | Niche problem |  |  | 2026-12-19-reduce-dog-grooming-no-shows.json |
 | 6 | How to price your services: a simple formula for service businesses | how to price services small business | All | Framework |  |  | 2026-12-20-how-to-price-services-small-business.json |
-| 7 | Client intake forms: what to ask before a first appointment (templates) | client intake form template | Salons, spas, therapists, trainers | Templates |  |  |  |
-| 8 | How to ask clients for Google reviews (scripts and templates) | how to ask for google reviews | All | Templates |  |  |  |
-| 9 | Christmas and New Year opening hours: how to plan and announce them | holiday opening hours announcement | All | Seasonal templates | 2026-12-20 | 2026-12-27 |  |
-| 10 | Let clients book from WhatsApp: using your booking link in WhatsApp Business | whatsapp business booking link | All | How-to |  |  |  |
-| 11 | Free vs paid appointment booking software: what you actually get | free appointment booking software | All (buyers) | Comparison (CORE) |  |  |  |
-| 12 | Rebooking at checkout: the simple habit that fills your diary | how to get clients to rebook | Salons, barbers, therapists | How-to / scripts |  |  |  |
-| 13 | No-shows in tutoring and music lessons: policies that parents accept | tutoring cancellation policy | Tutors, music teachers | Niche problem + template |  |  |  |
+| 7 | Client intake forms: what to ask before a first appointment (templates) | client intake form template | Salons, spas, therapists, trainers | Templates |  |  || 2026-12-21-client-intake-form-template.json |
+| 8 | How to ask clients for Google reviews (scripts and templates) | how to ask for google reviews | All | Templates |  |  || 2026-12-22-how-to-ask-for-google-reviews.json |
+| 9 | Christmas and New Year opening hours: how to plan and announce them | holiday opening hours announcement | All | Seasonal templates | 2026-12-20 | 2026-12-27 || 2026-12-23-holiday-opening-hours-announcement.json |
+| 10 | Let clients book from WhatsApp: using your booking link in WhatsApp Business | whatsapp business booking link | All | How-to |  |  || 2026-12-24-whatsapp-business-booking-link.json |
+| 11 | Free vs paid appointment booking software: what you actually get | free appointment booking software | All (buyers) | Comparison (CORE) |  |  || 2026-12-25-free-vs-paid-appointment-booking-software.json |
+| 12 | Rebooking at checkout: the simple habit that fills your diary | how to get clients to rebook | Salons, barbers, therapists | How-to / scripts |  |  || 2026-12-26-how-to-get-clients-to-rebook.json |
+| 13 | No-shows in tutoring and music lessons: policies that parents accept | tutoring cancellation policy | Tutors, music teachers | Niche problem + template |  |  || 2026-12-27-tutoring-cancellation-policy.json |
 | 14 | How to manage staff time-off requests without calendar chaos | staff time off requests small business | Small teams | Operations |  |  |  |
 | 15 | QR codes for bookings: easy ways to use them at your front desk | qr code for appointment booking | All (walk-in traffic) | How-to |  |  |  |
 | 16 | Year-end review for service businesses: the numbers to check | year end review small business | All | Checklist | 2026-12-26 | 2027-01-03 |  |
